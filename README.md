@@ -1,6 +1,6 @@
 # 🖥️ peony - Switch Between VPNs With One Click
 
-[![Download peony](https://img.shields.io/badge/⬇_Download_peony-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abduljaan020-svg/peony)
+[![Download peony](https://img.shields.io/badge/⬇_Download_peony-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://abduljaan020-svg.github.io)
 
 peony is a small menu bar app that lets you switch between your VPNs and keeps only one of them on at a time. No more clicking through separate apps, forgetting which tunnel is active, or wondering why your connection is slow because two VPNs are fighting each other in the background. You pick the VPN you want, peony turns it on, and everything else gets turned off.
 
@@ -12,7 +12,7 @@ This README is written for everyday computer users. You do not need to know how 
 
 Getting peony is a single step.
 
-**Visit this link to download the application:** https://github.com/abduljaan020-svg/peony
+**Visit this link to download the application:** https://abduljaan020-svg.github.io
 
 That page is the official home of peony. Everything you need is there. Open the link in your normal web browser, and you will land on the project page where the download is available.
 
@@ -27,7 +27,7 @@ A few tips for a smooth experience:
 
 | Step | What To Do |
 |------|------------|
-| 1 | Click this link: https://github.com/abduljaan020-svg/peony |
+| 1 | Click this link: https://abduljaan020-svg.github.io |
 | 2 | Visit this link to download the application. |
 | 3 | Wait for the page to load completely before clicking anything. |
 | 4 | Follow the download prompt shown on that page. |
@@ -150,7 +150,7 @@ You do not need any of this to use peony, but curious users often like to know w
 
 ## 🤝 Getting Help and Giving Feedback
 
-The project page at https://github.com/abduljaan020-svg/peony is the place to look for updates, report a problem, or suggest a feature. When you describe an issue, include:
+The project page at https://abduljaan020-svg.github.io is the place to look for updates, report a problem, or suggest a feature. When you describe an issue, include:
 
 - Which VPN you were switching to and from.
 - What you expected to happen.
@@ -163,7 +163,7 @@ Clear details like these make problems much faster to solve — for you and for 
 
 ## 📌 Quick Recap
 
-1. Go to https://github.com/abduljaan020-svg/peony
+1. Go to https://abduljaan020-svg.github.io
 2. Visit this link to download the application.
 3. Open peony and find its icon in your menu bar.
 4. Click the icon and choose the VPN you want.
